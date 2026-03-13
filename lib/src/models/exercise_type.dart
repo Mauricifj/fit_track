@@ -1,0 +1,15 @@
+enum ExerciseType {
+  running,
+  walking,
+  cycling,
+  swimming,
+  weightLifting,
+  yoga,
+  stretching,
+  pilates,
+  hiking,
+  dancing,
+  jumpRope,
+  boxing,
+  other,
+}

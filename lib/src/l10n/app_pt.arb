@@ -1,0 +1,123 @@
+{
+  "@@locale": "pt",
+
+  "appTitle": "FitTrack",
+
+  "navHome": "Início",
+  "navRegister": "Registrar",
+  "navHistory": "Histórico",
+
+  "greetingMorning": "Bom dia!",
+  "greetingAfternoon": "Boa tarde!",
+  "greetingEvening": "Boa noite!",
+  "greetingSubtitle": "Como você está se sentindo hoje?",
+
+  "moodHappy": "Feliz",
+  "moodGood": "Bem",
+  "moodNeutral": "Neutro",
+  "moodSad": "Triste",
+  "moodAwful": "Péssimo",
+
+  "todayMood": "Humor de hoje: {mood}",
+  "@todayMood": {
+    "placeholders": {
+      "mood": { "type": "String" }
+    }
+  },
+
+  "emptyDashboardTitle": "Nenhum registro hoje",
+  "emptyDashboardSubtitle": "Registre seu humor e saúde do dia!",
+
+  "ctaUpdate": "Atualizar registro",
+  "ctaRegister": "Registrar hoje",
+
+  "registerTitle": "Novo Registro",
+  "registerSubtitle": "Como foi o seu dia?",
+  "registerMoodLabel": "Seu humor",
+  "registerSaveButton": "Salvar Registro",
+  "registerSaveSuccess": "Registro salvo com sucesso! 🎉",
+
+  "errorSelectMood": "Selecione seu humor do dia.",
+  "errorEnterWater": "Informe seu consumo de água.",
+  "errorEnterSleep": "Informe suas horas de sono.",
+  "errorAddExercise": "Adicione pelo menos um exercício.",
+
+  "historyTitle": "Histórico",
+  "historyEmpty": "Nenhum registro ainda",
+  "historyCount": "{count, plural, =1{1 registro} other{{count} registros}}",
+  "@historyCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "historyEmptyTitle": "Seu histórico está vazio",
+  "historyEmptySubtitle": "Comece registrando seu humor\ne saúde do dia!",
+
+  "registerWaterLabel": "Consumo de água",
+  "registerWaterHint": "Quantidade em ml",
+  "registerWaterUnit": "ml",
+  "registerSleepLabel": "Horas de sono",
+  "registerSleepHint": "Horas dormidas",
+  "registerSleepUnit": "h",
+
+  "registerExerciseLabel": "Exercícios",
+  "addExerciseButton": "Adicionar exercício",
+  "removeExerciseTooltip": "Remover",
+  "exerciseDurationLabel": "Duração",
+  "exerciseTypeLabel": "Exercício",
+
+  "exerciseRunning": "Corrida",
+  "exerciseWalking": "Caminhada",
+  "exerciseCycling": "Ciclismo",
+  "exerciseSwimming": "Natação",
+  "exerciseWeightLifting": "Musculação",
+  "exerciseYoga": "Yoga",
+  "exerciseStretching": "Alongamento",
+  "exercisePilates": "Pilates",
+  "exerciseHiking": "Trilha",
+  "exerciseDancing": "Dança",
+  "exerciseJumpRope": "Pular Corda",
+  "exerciseBoxing": "Boxe",
+  "exerciseOther": "Outro",
+
+  "duration15": "15 min",
+  "duration30": "30 min",
+  "duration45": "45 min",
+  "duration60": "1 h",
+  "duration90": "1h 30",
+  "duration120": "2 h",
+
+  "dashboardWater": "Água: {amount} ml",
+  "@dashboardWater": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "dashboardSleep": "Sono: {hours} h",
+  "@dashboardSleep": {
+    "placeholders": {
+      "hours": { "type": "String" }
+    }
+  },
+  "dashboardExerciseCount": "{count, plural, =1{1 exercício} other{{count} exercícios}}",
+  "@dashboardExerciseCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "dashboardMoodScale": "Humor: {scale}/5",
+  "@dashboardMoodScale": {
+    "placeholders": {
+      "scale": { "type": "int" }
+    }
+  },
+  "dashboardDailyGoals": "Metas Diárias",
+  "dashboardGoalProgress": "{progress}% da meta",
+  "@dashboardGoalProgress": {
+    "placeholders": {
+      "progress": { "type": "int" }
+    }
+  },
+
+  "registerExistingRecordWarning": "Você já tem um registro para hoje. Salvar irá atualizar o registro atual."
+}

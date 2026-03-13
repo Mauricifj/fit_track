@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "fit_track",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "fit_track (web)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "chrome"]
+    }
+  ]
+}

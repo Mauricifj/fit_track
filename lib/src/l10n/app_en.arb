@@ -1,0 +1,123 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "FitTrack",
+
+  "navHome": "Home",
+  "navRegister": "Register",
+  "navHistory": "History",
+
+  "greetingMorning": "Good morning!",
+  "greetingAfternoon": "Good afternoon!",
+  "greetingEvening": "Good evening!",
+  "greetingSubtitle": "How are you feeling today?",
+
+  "moodHappy": "Happy",
+  "moodGood": "Good",
+  "moodNeutral": "Neutral",
+  "moodSad": "Sad",
+  "moodAwful": "Awful",
+
+  "todayMood": "Today's mood: {mood}",
+  "@todayMood": {
+    "placeholders": {
+      "mood": { "type": "String" }
+    }
+  },
+
+  "emptyDashboardTitle": "No record today",
+  "emptyDashboardSubtitle": "Register your mood and health for the day!",
+
+  "ctaUpdate": "Update record",
+  "ctaRegister": "Register today",
+
+  "registerTitle": "New Record",
+  "registerSubtitle": "How was your day?",
+  "registerMoodLabel": "Your mood",
+  "registerSaveButton": "Save Record",
+  "registerSaveSuccess": "Record saved successfully! 🎉",
+
+  "errorSelectMood": "Please select your mood.",
+  "errorEnterWater": "Please enter your water intake.",
+  "errorEnterSleep": "Please enter your sleep hours.",
+  "errorAddExercise": "Please add at least one exercise.",
+
+  "historyTitle": "History",
+  "historyEmpty": "No records yet",
+  "historyCount": "{count, plural, =1{1 record} other{{count} records}}",
+  "@historyCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "historyEmptyTitle": "Your history is empty",
+  "historyEmptySubtitle": "Start by recording your mood\nand health for the day!",
+
+  "registerWaterLabel": "Water intake",
+  "registerWaterHint": "Amount in ml",
+  "registerWaterUnit": "ml",
+  "registerSleepLabel": "Sleep hours",
+  "registerSleepHint": "Hours of sleep",
+  "registerSleepUnit": "h",
+
+  "registerExerciseLabel": "Exercises",
+  "addExerciseButton": "Add exercise",
+  "removeExerciseTooltip": "Remove",
+  "exerciseDurationLabel": "Duration",
+  "exerciseTypeLabel": "Exercise",
+
+  "exerciseRunning": "Running",
+  "exerciseWalking": "Walking",
+  "exerciseCycling": "Cycling",
+  "exerciseSwimming": "Swimming",
+  "exerciseWeightLifting": "Weight Lifting",
+  "exerciseYoga": "Yoga",
+  "exerciseStretching": "Stretching",
+  "exercisePilates": "Pilates",
+  "exerciseHiking": "Hiking",
+  "exerciseDancing": "Dancing",
+  "exerciseJumpRope": "Jump Rope",
+  "exerciseBoxing": "Boxing",
+  "exerciseOther": "Other",
+
+  "duration15": "15 min",
+  "duration30": "30 min",
+  "duration45": "45 min",
+  "duration60": "1 h",
+  "duration90": "1h 30",
+  "duration120": "2 h",
+
+  "dashboardWater": "Water: {amount} ml",
+  "@dashboardWater": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "dashboardSleep": "Sleep: {hours} h",
+  "@dashboardSleep": {
+    "placeholders": {
+      "hours": { "type": "String" }
+    }
+  },
+  "dashboardExerciseCount": "{count, plural, =1{1 exercise} other{{count} exercises}}",
+  "@dashboardExerciseCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "dashboardMoodScale": "Mood: {scale}/5",
+  "@dashboardMoodScale": {
+    "placeholders": {
+      "scale": { "type": "int" }
+    }
+  },
+  "dashboardDailyGoals": "Daily Goals",
+  "dashboardGoalProgress": "{progress}% of goal",
+  "@dashboardGoalProgress": {
+    "placeholders": {
+      "progress": { "type": "int" }
+    }
+  },
+
+  "registerExistingRecordWarning": "You already have an entry for today. Saving will update your current record."
+}
