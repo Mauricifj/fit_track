@@ -2,10 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/widget_previews.dart';
 
 import '../core/core.dart';
+import '../helpers/helpers.dart';
 import '../l10n/app_localizations.dart';
 import '../l10n/l10n_extensions.dart';
 import '../models/models.dart';
-import '../services/daily_record_service.dart';
+import '../services/services.dart';
 import '../viewmodels/viewmodels.dart';
 import 'widgets.dart';
 
@@ -140,23 +141,26 @@ class TodayRecordSection extends StatelessWidget {
   }
 }
 
-class _MockDailyRecordService extends DailyRecordService {
-  _MockDailyRecordService() : super(box: null as dynamic);
+final record = DailyRecord(
+  id: '1',
+  date: .now(),
+  mood: .happy,
+  waterMl: 1500,
+  sleepHours: 7.0,
+  exercises: [const ExerciseEntry(type: .walking, duration: .min30)],
+);
+
+class MockDailyRecordService extends DailyRecordService {
+  MockDailyRecordService() : super(box: FakeBox());
 
   @override
-  DailyRecord? getRecordByDate(DateTime date) => null;
+  DailyRecord? getRecordByDate(DateTime date) => record;
 }
 
 @Preview()
 Widget previewTodayRecordSection() {
-  final record = DailyRecord(
-    id: '1',
-    date: .now(),
-    mood: .happy,
-    waterMl: 1500,
-    sleepHours: 7.0,
-    exercises: [const ExerciseEntry(type: .walking, duration: .min30)],
-  );
+  final vm = DashboardViewModel(service: MockDailyRecordService());
+  vm.loadDashboard();
 
   return MaterialApp(
     localizationsDelegates: AppLocalizations.localizationsDelegates,
@@ -166,10 +170,7 @@ Widget previewTodayRecordSection() {
       body: SingleChildScrollView(
         child: Padding(
           padding: const .all(AppSizes.paddingLg),
-          child: TodayRecordSection(
-            record: record,
-            viewModel: DashboardViewModel(service: _MockDailyRecordService()),
-          ),
+          child: TodayRecordSection(record: record, viewModel: vm),
         ),
       ),
     ),
