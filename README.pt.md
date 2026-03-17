@@ -96,8 +96,8 @@ Utiliza **`gen_l10n`** — o sistema nativo de localização do Flutter.
 
 ### Pré-requisitos
 
-- Flutter SDK 3.35.1 ou superior
-- Dart SDK 3.9.0 ou superior
+- Flutter SDK 3.41.4 ou superior
+- Dart SDK 3.10.0 ou superior
 - Android Studio / Xcode (para emuladores)
 
 ### Passos
@@ -108,19 +108,19 @@ Utiliza **`gen_l10n`** — o sistema nativo de localização do Flutter.
 cd fit_track
 ```
 
-2. Instale as dependências:
+1. Instale as dependências:
 
 ```bash
 flutter pub get
 ```
 
-3. Execute a análise estática (opcional):
+1. Execute a análise estática (opcional):
 
 ```bash
 flutter analyze
 ```
 
-4. Execute o aplicativo:
+1. Execute o aplicativo:
 
 ```bash
 flutter run

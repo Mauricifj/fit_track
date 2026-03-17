@@ -96,8 +96,8 @@ Uses **`gen_l10n`** — Flutter's native localization system.
 
 ### Prerequisites
 
-- Flutter SDK 3.35.1 or higher
-- Dart SDK 3.9.0 or higher
+- Flutter SDK 3.41.4 or higher
+- Dart SDK 3.10.0 or higher
 - Android Studio / Xcode (for emulators)
 
 ### Steps
